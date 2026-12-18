@@ -45,7 +45,7 @@ jobs:
     # ************** REMOVE AFTER RELEASE ********************
     - name: Build binding
       run: |
-        pip install wheel && cd ../../binding/python && python setup.py sdist bdist_wheel && pip install dist/pvkoala-4.0.0-py3-none-any.whl
+        pip install setuptools wheel && cd ../../binding/python && python setup.py sdist bdist_wheel && pip install dist/pvkoala-4.0.0-py3-none-any.whl
     # ********************************************************
 
     - name: Install dependencies
@@ -94,7 +94,7 @@ jobs:
     # ************** REMOVE AFTER RELEASE ********************
     - name: Build binding
       run: |
-        pip install wheel && cd ../../binding/python && python setup.py sdist bdist_wheel && pip install dist/pvkoala-4.0.0-py3-none-any.whl
+        pip install setuptools wheel && cd ../../binding/python && python setup.py sdist bdist_wheel && pip install dist/pvkoala-4.0.0-py3-none-any.whl
     # ********************************************************
 
     - name: Install dependencies
