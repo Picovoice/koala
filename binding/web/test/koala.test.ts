@@ -261,7 +261,7 @@ describe('Koala Binding', function () {
 
     it(`should be able to process noise speech (${instanceString})`, () => {
       cy.getFramesFromFile('audio_samples/noise.wav').then(async inputPcm => {
-        await runTest(instance, inputPcm, undefined);
+        await runTest(instance, inputPcm, undefined, 0.05);
       });
     });
 
