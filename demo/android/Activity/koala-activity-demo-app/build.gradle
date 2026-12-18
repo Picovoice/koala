@@ -23,7 +23,7 @@ android {
 
     defaultConfig {
         applicationId "ai.picovoice.koalaactivitydemo"
-        minSdkVersion 21
+        minSdkVersion 24
         targetSdkVersion defaultTargetSdkVersion
         versionCode 1
         versionName "1.0"
