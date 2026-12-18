@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 55;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -11,6 +11,7 @@
 		02574DBE299569BB003FC0FA /* test.wav in Resources */ = {isa = PBXBuildFile; fileRef = 02574DBB299569BB003FC0FA /* test.wav */; };
 		02574DBF299569BB003FC0FA /* noise.wav in Resources */ = {isa = PBXBuildFile; fileRef = 02574DBC299569BB003FC0FA /* noise.wav */; };
 		02574DC0299569BB003FC0FA /* noise.wav in Resources */ = {isa = PBXBuildFile; fileRef = 02574DBC299569BB003FC0FA /* noise.wav */; };
+		074B43C130D5D07100DC396C /* Koala in Frameworks */ = {isa = PBXBuildFile; productRef = 074B43C030D5D07100DC396C /* Koala */; };
 		1E00655827CFF7EB006FF6E9 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E00655727CFF7EB006FF6E9 /* AppDelegate.swift */; };
 		1E00655C27CFF7EB006FF6E9 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E00655B27CFF7EB006FF6E9 /* ViewController.swift */; };
 		1E00655F27CFF7EB006FF6E9 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1E00655D27CFF7EB006FF6E9 /* Main.storyboard */; };
@@ -62,6 +63,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				074B43C130D5D07100DC396C /* Koala in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -161,6 +163,9 @@
 			dependencies = (
 			);
 			name = KoalaAppTest;
+			packageProductDependencies = (
+				074B43C030D5D07100DC396C /* Koala */,
+			);
 			productName = KoalaAppTest;
 			productReference = 1E00655427CFF7EB006FF6E9 /* KoalaAppTest.app */;
 			productType = "com.apple.product-type.application";
@@ -234,7 +239,7 @@
 			);
 			mainGroup = 1E00654B27CFF7EB006FF6E9;
 			packageReferences = (
-				1EE706372EECA81300D7B1A1 /* XCRemoteSwiftPackageReference "koala" */,
+				074B43BF30D5D07100DC396C /* XCLocalSwiftPackageReference "../../../../koala" */,
 			);
 			productRefGroup = 1E00655527CFF7EB006FF6E9 /* Products */;
 			projectDirPath = "";
@@ -463,9 +468,11 @@
 				DEVELOPMENT_TEAM = 65723695GD;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = KoalaAppTest/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PorcupineDemoApp;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = armv7;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
@@ -492,9 +499,11 @@
 				DEVELOPMENT_TEAM = 65723695GD;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = KoalaAppTest/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PorcupineDemoApp;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = armv7;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
@@ -647,6 +656,13 @@
 		};
 /* End XCConfigurationList section */
 
+/* Begin XCLocalSwiftPackageReference section */
+		074B43BF30D5D07100DC396C /* XCLocalSwiftPackageReference "../../../../koala" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../../../koala;
+		};
+/* End XCLocalSwiftPackageReference section */
+
 /* Begin XCRemoteSwiftPackageReference section */
 		1EE706372EECA81300D7B1A1 /* XCRemoteSwiftPackageReference "koala" */ = {
 			isa = XCRemoteSwiftPackageReference;
@@ -659,6 +675,10 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		074B43C030D5D07100DC396C /* Koala */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Koala;
+		};
 		1EE706382EECA83B00D7B1A1 /* Koala */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 1EE706372EECA81300D7B1A1 /* XCRemoteSwiftPackageReference "koala" */;
