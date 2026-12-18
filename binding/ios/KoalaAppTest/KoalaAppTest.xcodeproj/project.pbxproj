@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 60;
+	objectVersion = 55;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -12,6 +12,7 @@
 		02574DBF299569BB003FC0FA /* noise.wav in Resources */ = {isa = PBXBuildFile; fileRef = 02574DBC299569BB003FC0FA /* noise.wav */; };
 		02574DC0299569BB003FC0FA /* noise.wav in Resources */ = {isa = PBXBuildFile; fileRef = 02574DBC299569BB003FC0FA /* noise.wav */; };
 		074B43C130D5D07100DC396C /* Koala in Frameworks */ = {isa = PBXBuildFile; productRef = 074B43C030D5D07100DC396C /* Koala */; };
+		074B43C730D5DCCB00DC396C /* Koala in Frameworks */ = {isa = PBXBuildFile; productRef = 074B43C630D5DCCB00DC396C /* Koala */; };
 		1E00655827CFF7EB006FF6E9 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E00655727CFF7EB006FF6E9 /* AppDelegate.swift */; };
 		1E00655C27CFF7EB006FF6E9 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E00655B27CFF7EB006FF6E9 /* ViewController.swift */; };
 		1E00655F27CFF7EB006FF6E9 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1E00655D27CFF7EB006FF6E9 /* Main.storyboard */; };
@@ -64,6 +65,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				074B43C130D5D07100DC396C /* Koala in Frameworks */,
+				074B43C730D5DCCB00DC396C /* Koala in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -165,6 +167,7 @@
 			name = KoalaAppTest;
 			packageProductDependencies = (
 				074B43C030D5D07100DC396C /* Koala */,
+				074B43C630D5DCCB00DC396C /* Koala */,
 			);
 			productName = KoalaAppTest;
 			productReference = 1E00655427CFF7EB006FF6E9 /* KoalaAppTest.app */;
@@ -239,7 +242,7 @@
 			);
 			mainGroup = 1E00654B27CFF7EB006FF6E9;
 			packageReferences = (
-				074B43BF30D5D07100DC396C /* XCLocalSwiftPackageReference "../../../../koala" */,
+				074B43C530D5DCCB00DC396C /* XCRemoteSwiftPackageReference "koala" */,
 			);
 			productRefGroup = 1E00655527CFF7EB006FF6E9 /* Products */;
 			projectDirPath = "";
@@ -656,14 +659,15 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCLocalSwiftPackageReference section */
-		074B43BF30D5D07100DC396C /* XCLocalSwiftPackageReference "../../../../koala" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../../../../koala;
-		};
-/* End XCLocalSwiftPackageReference section */
-
 /* Begin XCRemoteSwiftPackageReference section */
+		074B43C530D5DCCB00DC396C /* XCRemoteSwiftPackageReference "koala" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Picovoice/koala.git";
+			requirement = {
+				kind = exactVersion;
+				version = 4.0.0;
+			};
+		};
 		1EE706372EECA81300D7B1A1 /* XCRemoteSwiftPackageReference "koala" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Picovoice/koala";
@@ -677,6 +681,11 @@
 /* Begin XCSwiftPackageProductDependency section */
 		074B43C030D5D07100DC396C /* Koala */ = {
 			isa = XCSwiftPackageProductDependency;
+			productName = Koala;
+		};
+		074B43C630D5DCCB00DC396C /* Koala */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 074B43C530D5DCCB00DC396C /* XCRemoteSwiftPackageReference "koala" */;
 			productName = Koala;
 		};
 		1EE706382EECA83B00D7B1A1 /* Koala */ = {
