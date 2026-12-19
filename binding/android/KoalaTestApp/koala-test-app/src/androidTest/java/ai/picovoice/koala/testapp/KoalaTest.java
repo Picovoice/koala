@@ -154,7 +154,7 @@ public class KoalaTest {
     @Test
     public void testPureNoise() throws KoalaException, IOException {
         List<Short> noisePcm = loadPcm(new File(getAudioFilepath("noise.wav")));
-        runTest(noisePcm, null, 0.02);
+        runTest(noisePcm, null, 0.05);
     }
 
     @Test

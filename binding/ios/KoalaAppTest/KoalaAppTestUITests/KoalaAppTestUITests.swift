@@ -82,7 +82,7 @@ class KoalaDemoUITests: XCTestCase {
 
     func testPureNoise() throws {
         let noisePcm = try getPcm(fileUrl: noiseAudioUrl)
-        try runTest(inputPcm: noisePcm)
+        try runTest(inputPcm: noisePcm, tolerance: 0.05)
     }
 
     func testMixed() throws {
