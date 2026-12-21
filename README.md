@@ -320,6 +320,10 @@ Replace `${ACCESS_KEY}` with yours obtained from [Picovoice Console](https://con
 
 ## Releases
 
+### v4.0.0 - December 21th, 2026
+
+ - Bugfixes
+
 ### v3.0.0 - December 9th, 2025
 
  - Improved engine performance

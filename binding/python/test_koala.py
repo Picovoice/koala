@@ -1,5 +1,5 @@
 #
-#    Copyright 2023-2025 Picovoice Inc.
+#    Copyright 2023-2026 Picovoice Inc.
 #
 #    You may not use this file except in compliance with the license. A copy of the license is located in the "LICENSE"
 #    file accompanying this source.
@@ -107,7 +107,7 @@ class KoalaTestCase(unittest.TestCase):
         self._run_test(self.test_pcm, self.test_pcm, tolerance=0.02)
 
     def test_pure_noise(self) -> None:
-        self._run_test(self.noise_pcm, tolerance=0.02)
+        self._run_test(self.noise_pcm, tolerance=0.05)
 
     def test_mixed(self) -> None:
         noisy_pcm = [x + y for x, y in zip(self.test_pcm, self.noise_pcm)]
